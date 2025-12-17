@@ -67,28 +67,6 @@ Lucide Icons – Modern UI icons
 
 CSS (Custom) – Professional responsive styling
 
-📁 Project Structure
-pairs-trading-platform/
-│
-├── backend/
-│   ├── app/
-│   ├── core/
-│   ├── analytics/
-│   ├── alerts/
-│   ├── requirements.txt
-│   ├── main.py
-│   └── .env (ignored)
-│
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   ├── vite.config.js
-│   └── .env (ignored)
-│
-├── .gitignore
-├── README.md
-└── LICENSE (optional)
 
 ⚙️ Installation & Setup
 1️⃣ Clone Repository
@@ -111,6 +89,9 @@ JWT_SECRET=your_secret_key
 Run backend:
 
 uvicorn main:app --reload
+
+Also to run and get real time data go to the client folder inside backend and run this command
+python client.runner
 
 
 Backend runs at:
