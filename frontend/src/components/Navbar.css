@@ -1,0 +1,168 @@
+/* --- GLOBAL --- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 0.7rem 0;
+  font-family: 'Inter', sans-serif; /* Using a clean, professional font */
+}
+
+/* --- GLASS MORPHISM EFFECT (Original Color Kept) --- */
+.glass-nav {
+  /* Retaining the original bright blue/indigo background */
+  background: rgba(37, 99, 235, 0.95); /* #2563eb */
+  backdrop-filter: blur(12px); /* Slightly refined blur */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Soft shadow for lift */
+}
+
+
+/* --- CONTAINER FLEX & PADDING --- */
+.navbar .container {
+  max-width: 1200px; /* Set a max width for large screens */
+  margin: 0 auto;
+  padding: 0 1.5rem; /* Standard desktop padding */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* --- BRAND --- */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.navbar-brand:hover {
+  opacity: 0.9;
+}
+
+.brand-icon {
+  width: 38px; /* Slightly smaller icon container */
+  height: 38px;
+  border-radius: 10px; /* Cleaner radius */
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.5);
+  transition: box-shadow 0.2s ease;
+}
+
+.brand-icon:hover {
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.6);
+}
+
+/* --- TOGGLE BUTTON (Mobile) --- */
+.navbar-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #a5b4fc; /* Light indigo color for visibility */
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: color 0.2s;
+}
+
+.navbar-toggle:hover {
+    color: white;
+}
+
+/* --- MENU LINKS (Desktop) --- */
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navbar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #d1d5db; /* Light gray text for contrast */
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.navbar-link:hover {
+  background: rgba(255, 255, 255, 0.15); /* Slightly stronger hover background */
+  transform: none; /* No movement on hover for professionalism */
+  color: white;
+}
+
+
+/* LOGOUT BUTTON (Distinct Look) */
+.logout-btn {
+  color: white;
+  /* Distinct, bold gradient for the main action */
+  background: linear-gradient(90deg, #dc2626, #f87171); /* Red gradient for logout action */
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background: linear-gradient(90deg, #b91c1c, #dc2626); /* Darker red on hover */
+  color: white;
+  transform: none; /* No movement on hover */
+}
+
+/* --- MOBILE RESPONSIVE --- */
+@media (max-width: 992px) { /* Using 992px breakpoint */
+  .navbar .container {
+    padding: 0 1rem;
+  }
+  
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-menu {
+    position: absolute; 
+    top: 55px; 
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: 1rem 0;
+    gap: 0.5rem;
+    
+    /* Mobile menu uses a darker background for better separation and legibility */
+    background: rgba(17, 24, 39, 0.95); 
+    backdrop-filter: blur(12px);
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+
+    /* Animation for sliding down */
+    transform: translateY(-100%); 
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+  }
+
+  .navbar-menu.active {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .navbar-link {
+    justify-content: flex-start; /* Align links to the left on mobile */
+    width: 95%; 
+    padding: 0.8rem 1.5rem;
+    margin: 0 auto; 
+    font-size: 1rem;
+    font-weight: 500;
+  }
+}

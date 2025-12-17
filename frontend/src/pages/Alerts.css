@@ -1,0 +1,359 @@
+/* --- BASE LAYOUT & TYPOGRAPHY --- */
+.alerts-page {
+  padding: 2.5rem 2rem; /* Increased overall padding for professionalism */
+  min-height: 100vh;
+  background: #f4f7f9; /* Lighter, subtle background */
+  font-family: 'Poppins', sans-serif;
+}
+
+.alerts-header h1 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 2.5rem; /* Slightly larger heading */
+  font-weight: 700; /* Ensure clear hierarchy */
+  color: #1a202c; /* Darker text for professionalism */
+  margin-bottom: 0.3rem;
+}
+
+.alerts-header p {
+  font-size: 1rem; /* Slightly larger text */
+  color: #718096;
+  margin-bottom: 2.5rem; /* Increased space below header */
+}
+
+/* --- CARD STYLE (Forms and Table Containers) --- */
+.card {
+  background: #fff;
+  border-radius: 16px; /* Slightly refined border-radius */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); /* Lighter, more elegant shadow */
+  border: 1px solid #e2e8f0; /* Subtle border for definition */
+}
+
+.card.card-form {
+  padding: 1.5rem 1.8rem; /* Slightly reduced padding inside form cards */
+  margin-bottom: 1.5rem;
+}
+
+.card .card-header {
+  padding: 1.2rem 1.8rem;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.card .card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 0;
+}
+
+/* --- FORM LAYOUT & ELEMENTS --- */
+.alerts-form .form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Min width increased */
+  gap: 1.5rem;
+  align-items: end;
+}
+
+.form-group label {
+  font-weight: 500; /* Slightly lighter label font */
+  color: #4a5568;
+  margin-bottom: 0.5rem; /* Increased label spacing */
+  display: block;
+}
+
+.form-group select,
+.form-group input {
+  width: 100%;
+  padding: 0.65rem 1rem; /* Slightly more vertical padding */
+  border-radius: 10px; /* Slightly smaller radius for sleekness */
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+  background: #f7f9fb; /* Slight off-white background for inputs */
+}
+
+.form-group select:hover,
+.form-group input:hover,
+.form-group select:focus,
+.form-group input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1); /* Subtle ring focus effect */
+  background: #fff;
+}
+
+.form-group.action {
+  display: flex;
+  align-items: flex-end;
+}
+
+/* --- BUTTONS --- */
+.btn-primary,
+.btn-success,
+.btn-secondary { /* Added secondary button style */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0.65rem 1.4rem; /* More prominent padding */
+  transition: all 0.2s ease;
+  border: none;
+  cursor: pointer;
+}
+
+/* Button Group Styling for Filter */
+.btn-group {
+    display: flex;
+    border: 1px solid #3b82f6;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.btn-group .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.95rem;
+    border-radius: 0;
+    transition: none;
+    box-shadow: none;
+}
+
+.btn-group .btn:not(:last-child) {
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-secondary {
+    background: #fff;
+    color: #4a5568;
+    box-shadow: none;
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background: #f0f4f8;
+    color: #3b82f6;
+    transform: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.2);
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.3);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.2);
+}
+
+.btn-success:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* --- ALERTS (Status Messages) --- */
+.alert {
+  margin-top: 1rem;
+  padding: 1rem 1.2rem; /* Increased padding */
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* Increased gap */
+  font-size: 1rem;
+  font-weight: 500;
+  border-left: 5px solid; /* Stronger visual cue */
+}
+
+.alert-success {
+  background: #f0fdf4;
+  color: #047857;
+  border-color: #10b981;
+}
+
+.alert-danger {
+  background: #fff1f2;
+  color: #b91c1c;
+  border-color: #ef4444;
+}
+
+/* --- TABLE STYLES --- */
+.card-body {
+    padding: 0;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.table thead th {
+  background: #f7f9fb; /* Light header background */
+  color: #4a5568;
+  font-weight: 600;
+  text-align: left;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  padding: 1rem 1.8rem;
+}
+
+.table tbody tr:hover {
+  background: #fcfdfe; /* Subtle row hover effect */
+}
+
+.table th,
+.table td {
+  padding: 1rem 1.8rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* --- BADGES --- */
+.badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 9999px; /* Pill shape */
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.badge-primary {
+  background: #3b82f6;
+  color: white;
+}
+
+.badge-danger {
+  background: #ef4444;
+  color: white;
+}
+
+.badge-success {
+  background: #10b981;
+  color: white;
+}
+
+/* --- EMPTY STATE --- */
+.empty-state {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  margin-top: 2rem;
+  border: 1px solid #e2e8f0;
+}
+
+.empty-state svg {
+  color: #a0aec0;
+  margin-bottom: 1.5rem;
+}
+
+.empty-state h3 {
+    font-size: 1.5rem;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+}
+.empty-state p {
+    color: #718096;
+}
+
+
+/* --- RESPONSIVE IMPROVEMENTS --- */
+
+/* Tablet/Medium Screens */
+@media (max-width: 992px) {
+    .alerts-page {
+        padding: 2rem 1.5rem;
+    }
+    .alerts-header h1 {
+        font-size: 2.2rem;
+    }
+    .alerts-form .form-row {
+        gap: 1.2rem;
+    }
+    /* Stack form elements if there are too many (e.g., 4 or more) */
+    .alerts-form .form-row:has(.form-group:nth-child(4)) { 
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
+    }
+}
+
+/* Mobile Screens */
+@media (max-width: 768px) {
+  .alerts-page {
+    padding: 1.5rem 1rem; /* tighter padding on mobile */
+  }
+
+  .alerts-header h1 {
+    font-size: 2rem;
+  }
+  
+  .alerts-form .form-row {
+    grid-template-columns: 1fr; /* Stack vertically */
+    gap: 1rem;
+  }
+
+  .form-group.action {
+    flex-direction: column; /* Stack button below label on mobile */
+    align-items: stretch;
+  }
+  
+  .form-group.action .btn {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  /* Handle Filter Buttons stacking on mobile */
+  .filter-actions label {
+    display: none !important; /* Hide label */
+  }
+  .filter-actions .btn-group {
+      width: 100%;
+      margin-top: 0.5rem;
+  }
+  /* Remove rounded edges for better stacking visual */
+  .btn-group {
+    border-radius: 0;
+  }
+  .btn-group .btn:first-child {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+  }
+  .btn-group .btn:last-child {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+  
+  /* Ensure refresh button is below filter group */
+  .refresh-action {
+    order: 4; /* Push to the end */
+  }
+
+  /* Table responsive styles (Horizontal scroll is acceptable for complex tables) */
+  .table th,
+  .table td {
+      padding: 0.75rem 1rem;
+  }
+}

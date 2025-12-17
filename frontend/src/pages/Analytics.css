@@ -1,0 +1,174 @@
+/* =========================
+   ANALYTICS PAGE LAYOUT
+========================= */
+.analytics {
+  padding: 2rem 1.5rem;
+  min-height: 100vh;
+  background: #f1f5f9;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* =========================
+   HEADER
+========================= */
+.analytics-header {
+  margin-bottom: 2rem;
+}
+
+.analytics-header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.25rem;
+}
+
+.analytics-header p {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+/* =========================
+   FORM / SYMBOL SELECTION
+========================= */
+.card-form {
+  background: #fff;
+  border-radius: 20px;
+  padding: 1.6rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 14px 36px rgba(0,0,0,0.08);
+}
+
+.analytics-form .form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+
+.analytics-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.analytics-form label {
+  font-size: 0.85rem;
+  color: #475569;
+  margin-bottom: 0.25rem;
+}
+
+.analytics-form select {
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.analytics-form select:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 3px 12px rgba(59,130,246,0.2);
+}
+
+.analytics-form .action button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+/* =========================
+   ANALYTICS CARDS
+========================= */
+.analytics-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.6rem;
+  margin-bottom: 3rem;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.6rem;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+  transition: all 0.25s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 38px rgba(0,0,0,0.12);
+}
+
+.stat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.stat-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 0.35rem;
+  text-transform: uppercase;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.25rem;
+}
+
+.stat-description {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+/* =========================
+   ALERTS / ERROR
+========================= */
+.alert {
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #fff;
+}
+
+.alert-danger {
+  background: #dc2626;
+}
+
+/* =========================
+   RESPONSIVE FIXES
+========================= */
+@media (max-width: 900px) {
+  .analytics-form .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .analytics-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card-form {
+    padding: 1.3rem;
+  }
+}

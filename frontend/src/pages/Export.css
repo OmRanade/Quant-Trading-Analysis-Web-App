@@ -1,0 +1,195 @@
+/* --- BASE LAYOUT & TYPOGRAPHY --- */
+.export-page {
+  padding: 3rem 0;
+  min-height: calc(100vh - 72px);
+  background: #f7f9fb; /* Light, clean background */
+  font-family: 'Inter', sans-serif; /* Modern, professional font */
+}
+
+/* Ensure content is centered and contained */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.export-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.export-header h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 0.5rem;
+}
+
+.export-header p {
+  font-size: 1rem;
+  color: #718096;
+}
+
+/* --- CARD STYLE --- */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Soft, subtle shadow */
+  border: 1px solid #e2e8f0;
+  overflow: hidden; /* Contains card-header/body */
+}
+
+.card-header {
+  padding: 1.25rem 2rem;
+  border-bottom: 1px solid #edf2f7;
+  background-color: #f7f9fb;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 0;
+}
+
+.card-body {
+  padding: 2rem;
+}
+
+/* --- FORM LAYOUT & ELEMENTS --- */
+.export-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Use grid for professional layout */
+  gap: 2rem;
+  align-items: flex-end; /* Align elements to the bottom line */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.form-select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+  background: #fff;
+  appearance: none; /* Remove default browser arrow */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%236B7280'%3E%3Cpath fill-rule='evenodd' d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z' clip-rule='evenodd'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1.2em;
+}
+
+.form-select:hover,
+.form-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* --- BUTTONS --- */
+.btn-primary.btn-lg {
+  grid-column: 1 / -1; /* Make button span the entire width in the grid */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 0.9rem 1.5rem; /* Large, prominent button */
+  transition: all 0.3s ease;
+  border: none;
+  background: linear-gradient(145deg, #3b82f6, #4c7ce5); /* Gradient for attractiveness */
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: 0 5px 20px rgba(59, 130, 246, 0.3);
+}
+
+.btn-primary.btn-lg:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.4);
+}
+
+.btn-primary.btn-lg:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* --- ALERTS (Status Messages) --- */
+.alert {
+  padding: 1rem 1.25rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-left: 5px solid;
+}
+
+.alert-success {
+  background: #f0fdf4;
+  color: #047857;
+  border-color: #10b981;
+}
+
+.alert-danger {
+  background: #fff1f2;
+  color: #b91c1c;
+  border-color: #ef4444;
+}
+
+
+/* --- RESPONSIVE IMPROVEMENTS --- */
+
+@media (max-width: 768px) {
+  .export-page {
+    padding: 2rem 0;
+  }
+  .container {
+    padding: 0 1rem;
+  }
+  .export-header h1 {
+    font-size: 2rem;
+  }
+  .card-body {
+    padding: 1.5rem;
+  }
+  .export-form {
+    grid-template-columns: 1fr; /* Stack all fields vertically */
+    gap: 1.5rem;
+  }
+  .btn-primary.btn-lg {
+    grid-column: auto; /* Remove span */
+  }
+}
+
+@media (max-width: 480px) {
+  .export-header h1 {
+    font-size: 1.75rem;
+  }
+  .card-body {
+    padding: 1rem;
+  }
+}
